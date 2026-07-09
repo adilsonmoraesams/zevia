@@ -10,11 +10,11 @@ return [
         'csrf_secret' => 'zevia_csrf_secret_change_this_32chars',
     ],
     'db' => [
-        'host' => '10.0.0.100',
+        'host' => '',
         'port' => 3306,
-        'name' => 'zevia',
-        'user' => 'root',
-        'pass' => 'asd123',
+        'name' => '',
+        'user' => '',
+        'pass' => '',
         'charset' => 'utf8mb4',
     ],
 ];
