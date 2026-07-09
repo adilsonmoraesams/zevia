@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir *)",
+      "Bash(mysql *)",
+      "Bash(php *)",
+      "Bash(sqlite3 *)",
+      "Bash(dpkg *)",
+      "Bash(apt *)",
+      "Bash(systemctl *)",
+      "Bash(mysqld *)",
+      "Bash(apt-get *)",
+      "Bash(sudo *)"
+    ]
+  },
+  "$version": 4
+}
